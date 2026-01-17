@@ -1,35 +1,82 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Portfolio Analytics Dashboard</title>
+  <title>Portfolio Analytics Dashboard | Python + SQL + Streamlit</title>
+  <meta name="description" content="Interactive dashboard for portfolio performance & risk monitoring built with Python, SQL (SQLite) and Streamlit." />
 
-  <!-- LinkedIn preview card -->
+  <!-- Canonical (your GitHub Pages URL) -->
+  <link rel="canonical" href="https://giahuth-88.github.io/portfolio-analytics-dashboard/" />
+
+  <!-- Open Graph / LinkedIn preview -->
   <meta property="og:title" content="Portfolio Analytics Dashboard (Python + SQL + Streamlit)" />
-  <meta property="og:description" content="Interactive dashboard for portfolio performance & risk monitoring." />
+  <meta property="og:description" content="Interactive dashboard for portfolio performance & risk monitoring. Includes returns, volatility, max drawdown, and Sharpe (rf-adjusted)." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://giahuth-88.github.io/portfolio-analytics-dashboard/" />
+
+  <!-- IMPORTANT: Add an image file (e.g., og.png) into the repo root and keep this path -->
+  <meta property="og:image" content="https://giahuth-88.github.io/portfolio-analytics-dashboard/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter card (also helps some platforms) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Portfolio Analytics Dashboard (Python + SQL + Streamlit)" />
+  <meta name="twitter:description" content="Interactive dashboard for portfolio performance & risk monitoring." />
+  <meta name="twitter:image" content="https://giahuth-88.github.io/portfolio-analytics-dashboard/og.png" />
+
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #fff; color: #111; }
+    .wrap { padding: 18px; max-width: 1100px; margin: 0 auto; }
+    .title { margin: 0 0 6px; font-size: 28px; }
+    .sub { margin: 0 0 14px; color: #444; }
+    .card { border: 1px solid #eee; border-radius: 14px; overflow: hidden; background: #fafafa; }
+    .hint { margin: 12px 0 0; color: #666; font-size: 14px; }
+    .btnrow { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 18px; }
+    a.btn {
+      display: inline-block; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid #e5e5e5; background: #fff; color: #111; text-decoration: none;
+      font-size: 14px;
+    }
+    a.btn:hover { background: #f6f6f6; }
+    iframe { width: 100%; height: 85vh; border: 0; background: #fff; }
+    .footer { margin: 16px 0 0; color: #888; font-size: 12px; }
+  </style>
 </head>
 
-<body style="margin:0;font-family:system-ui;">
-  <div style="padding:16px;max-width:1100px;margin:0 auto;">
-    <h1 style="margin:0 0 8px;">📈 Portfolio Analytics Dashboard</h1>
-    <p style="margin:0 0 16px;color:#444;">
-      Python + SQL (SQLite) + Streamlit | Portfolio performance & risk monitoring
-    </p>
+<body>
+  <div class="wrap">
+    <h1 class="title">📈 Portfolio Analytics Dashboard</h1>
+    <p class="sub">Python + SQL (SQLite) + Streamlit | Portfolio performance &amp; risk monitoring</p>
 
-    <div style="border:1px solid #eee;border-radius:12px;overflow:hidden;">
+    <div class="btnrow">
+      <a class="btn" href="https://portfolio-performance-risk.streamlit.app" target="_blank" rel="noopener noreferrer">
+        Open Live Demo (Streamlit)
+      </a>
+      <a class="btn" href="https://giahuth-88.github.io/portfolio-analytics-dashboard/" target="_blank" rel="noopener noreferrer">
+        GitHub Pages Landing
+      </a>
+    </div>
+
+    <div class="card">
       <iframe
         src="https://portfolio-performance-risk.streamlit.app/?embedded=true"
-        style="width:100%;height:85vh;border:0;"
         allow="clipboard-read; clipboard-write"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
       ></iframe>
     </div>
 
-    <p style="margin:12px 0 0;color:#666;font-size:14px;">
-      If the embed is blocked, open the live demo directly:
-      <a href="https://portfolio-performance-risk.streamlit.app" target="_blank">Streamlit Live Demo</a>
+    <p class="hint">
+      If the embedded view is blocked by browser/security policy, use:
+      <a href="https://portfolio-performance-risk.streamlit.app" target="_blank" rel="noopener noreferrer">Streamlit Live Demo</a>.
     </p>
+
+    <div class="footer">
+      Tip: For a clean LinkedIn preview, upload a 1200×630 image named <b>og.png</b> to the repo root.
+    </div>
   </div>
 </body>
 </html>
